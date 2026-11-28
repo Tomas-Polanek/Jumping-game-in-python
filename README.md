@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/icon.svg" alt="Jumping Game" width="112" />
+</p>
+
 # Jumping Game in Python
 
 This is a simple game in Python.
