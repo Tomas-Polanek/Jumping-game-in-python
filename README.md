@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/icon.svg" alt="Jumping Game" width="112" />
+<img src="docs/icon.png" alt="Jumping Game" width="112" />
 
 # Jumping Game in Python
 
